@@ -1,210 +1,290 @@
 {
   "sections": {
-    "image_banner": {
+    "announcement": {
+      "type": "announcement-bar",
+      "blocks": {
+        "msg1": {
+          "type": "announcement",
+          "settings": {
+            "text": "🚚 Free Shipping on All Orders  ·  Limited Stock — Order Today",
+            "link": ""
+          }
+        },
+        "msg2": {
+          "type": "announcement",
+          "settings": {
+            "text": "⭐⭐⭐⭐⭐  Rated 4.9 by 2,800+ Women  ·  30-Day Money-Back Guarantee",
+            "link": ""
+          }
+        }
+      },
+      "block_order": ["msg1", "msg2"],
+      "settings": {
+        "auto_rotate": true,
+        "change_slides_speed": 4,
+        "color_scheme": "scheme-3",
+        "show_line_separator": false,
+        "show_social": false,
+        "enable_country_selector": false,
+        "enable_language_selector": false
+      }
+    },
+    "marquee": {
+      "type": "drvn-marquee",
+      "blocks": {
+        "i1": { "type": "item", "settings": { "text": "Free Shipping on All Orders" } },
+        "i2": { "type": "item", "settings": { "text": "30-Day Money-Back Guarantee" } },
+        "i3": { "type": "item", "settings": { "text": "4.9 Stars · 2,800+ Reviews" } },
+        "i4": { "type": "item", "settings": { "text": "Cruelty-Free & 100% Vegan" } },
+        "i5": { "type": "item", "settings": { "text": "Professional-Grade Quality" } },
+        "i6": { "type": "item", "settings": { "text": "As Seen on TikTok" } }
+      },
+      "block_order": ["i1", "i2", "i3", "i4", "i5", "i6"]
+    },
+    "hero": {
       "type": "image-banner",
       "blocks": {
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Image banner",
+            "heading": "Airbrushed Skin.\nEvery Single Day.",
             "heading_size": "h0"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "Give customers details about the banner image(s) or content on the template.",
+            "text": "The Buffer Brush — ultra-dense bristles engineered for seamless, professional coverage in under 60 seconds.",
             "text_style": "body"
           }
         },
         "button": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Shop all",
+            "button_label_1": "Shop The Buffer Brush",
             "button_link_1": "shopify://collections/all",
-            "button_style_secondary_1": true,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
+            "button_style_secondary_1": false,
+            "button_label_2": "See How It Works",
+            "button_link_2": "/pages/how-to-use",
+            "button_style_secondary_2": true
           }
         }
       },
-      "block_order": [
-        "heading",
-        "text",
-        "button"
-      ],
+      "block_order": ["heading", "text", "button"],
       "settings": {
-        "image_overlay_opacity": 40,
+        "image_overlay_opacity": 30,
         "image_height": "large",
-        "desktop_content_position": "bottom-center",
+        "desktop_content_position": "middle-left",
         "show_text_box": false,
-        "desktop_content_alignment": "center",
+        "desktop_content_alignment": "left",
         "color_scheme": "scheme-3",
         "mobile_content_alignment": "center",
         "stack_images_on_mobile": false,
         "show_text_below": false
       }
     },
-    "rich_text": {
-      "type": "rich-text",
+    "trust_badges": {
+      "type": "drvn-trust-badges",
       "blocks": {
-        "heading": {
-          "type": "heading",
+        "b1": { "type": "badge", "settings": { "icon": "truck", "label": "Free Shipping" } },
+        "b2": { "type": "badge", "settings": { "icon": "shield", "label": "30-Day Guarantee" } },
+        "b3": { "type": "badge", "settings": { "icon": "lock", "label": "Secure Checkout" } },
+        "b4": { "type": "badge", "settings": { "icon": "heart", "label": "Cruelty-Free" } }
+      },
+      "block_order": ["b1", "b2", "b3", "b4"]
+    },
+    "pain_points": {
+      "type": "drvn-pain-points",
+      "blocks": {
+        "p1": {
+          "type": "pain_point",
           "settings": {
-            "heading": "Talk about your brand",
-            "heading_size": "h1"
+            "emoji": "😩",
+            "title": "Streaky, Uneven Foundation",
+            "text": "You apply your foundation and it still looks patchy. Lines, streaks, and visible brush marks that no amount of blending seems to fix."
           }
         },
-        "text": {
-          "type": "text",
+        "p2": {
+          "type": "pain_point",
           "settings": {
-            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.<\/p>"
+            "emoji": "💸",
+            "title": "Wasting Expensive Product",
+            "text": "Cheap brushes absorb your foundation like a sponge — you're paying more per application just because your brush is wrong."
+          }
+        },
+        "p3": {
+          "type": "pain_point",
+          "settings": {
+            "emoji": "⏱️",
+            "title": "25 Minutes to Look 'Okay'",
+            "text": "You're blending, buffing, layering — and still not getting that flawless, professional finish you see on your feed."
+          }
+        },
+        "s1": {
+          "type": "solution",
+          "settings": {
+            "title": "There's a better way.",
+            "text": "The Buffer Brush was engineered with ultra-dense, tapered bristles that buff foundation into skin — not onto it. Airbrushed, seamless coverage in under 60 seconds."
           }
         }
       },
-      "block_order": [
-        "heading",
-        "text"
-      ],
+      "block_order": ["p1", "p2", "p3", "s1"],
       "settings": {
-        "color_scheme": "scheme-1",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 0
+        "eyebrow": "Sound Familiar?",
+        "title": "Your Makeup Routine Is Harder Than It Needs To Be",
+        "subtitle": "Most brushes weren't designed to actually blend. The Buffer Brush was."
       }
     },
-    "featured_collection": {
-      "type": "featured-collection",
-      "settings": {
-        "title": "Featured products",
-        "heading_size": "h2",
-        "collection": "all",
-        "products_to_show": 8,
-        "columns_desktop": 4,
-        "color_scheme": "scheme-1",
-        "show_view_all": false,
-        "swipe_on_mobile": false,
-        "image_ratio": "adapt",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": false,
-        "columns_mobile": "2",
-        "padding_top": 28,
-        "padding_bottom": 36
-      }
-    },
-    "collage": {
-      "type": "collage",
+    "featured_product": {
+      "type": "featured-product",
       "blocks": {
-        "collection-0": {
-          "type": "collection",
+        "title": { "type": "title" },
+        "price": { "type": "price" },
+        "buy_buttons": {
+          "type": "buy_buttons",
           "settings": {
-            "collection": ""
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false
           }
         },
-        "product": {
-          "type": "product",
-          "settings": {
-            "product": "",
-            "second_image": false
-          }
-        },
-        "collection-1": {
-          "type": "collection",
-          "settings": {
-            "collection": ""
-          }
-        }
+        "description": { "type": "description" }
       },
-      "block_order": [
-        "collection-0",
-        "product",
-        "collection-1"
-      ],
+      "block_order": ["title", "price", "buy_buttons", "description"],
       "settings": {
-        "heading": "Multimedia collage",
-        "heading_size": "h2",
-        "desktop_layout": "left",
-        "mobile_layout": "collage",
-        "color_scheme": "scheme-1",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
-    "video": {
-      "type": "video",
-      "settings": {
-        "heading": "",
-        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "heading": "The Buffer Brush",
         "heading_size": "h1",
-        "description": "",
-        "full_width": false,
         "color_scheme": "scheme-1",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "secondary_background": false,
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "enable_sticky_info": true,
+        "gallery_layout": "stacked",
+        "mobile_thumbnails": "hide",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 60,
+        "padding_bottom": 60
       }
     },
-    "multicolumn": {
-      "type": "multicolumn",
+    "how_to_use": {
+      "type": "drvn-how-to-use",
       "blocks": {
-        "column1": {
-          "type": "column",
+        "step1": {
+          "type": "step",
           "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
-            "link_label": "",
-            "link": ""
+            "title": "Apply",
+            "text": "Dot your foundation directly onto clean, moisturized skin. Start at the center of your face for the most natural finish."
           }
         },
-        "column2": {
-          "type": "column",
+        "step2": {
+          "type": "step",
           "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
-            "link_label": "",
-            "link": ""
+            "title": "Buff",
+            "text": "Using small circular motions, buff the foundation into your skin. The ultra-dense bristles diffuse product evenly — no harsh lines, ever."
           }
         },
-        "column3": {
-          "type": "column",
+        "step3": {
+          "type": "step",
           "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
-            "link_label": "",
-            "link": ""
+            "title": "Build",
+            "text": "Layer thin coats to build your perfect coverage. Full glam or barely-there — The Buffer Brush gives you total control."
           }
         }
       },
-      "block_order": [
-        "column1",
-        "column2",
-        "column3"
-      ],
+      "block_order": ["step1", "step2", "step3"],
       "settings": {
-        "title": "",
-        "heading_size": "h1",
-        "image_width": "third",
-        "image_ratio": "adapt",
-        "columns_desktop": 3,
-        "column_alignment": "center",
-        "background_style": "none",
-        "button_label": "",
-        "button_link": "",
-        "swipe_on_mobile": false,
-        "color_scheme": "scheme-1",
-        "columns_mobile": "1",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "eyebrow": "How To Use",
+        "title": "Flawless Skin in 3 Steps",
+        "subtitle": "No tutorials needed. The Buffer Brush makes professional-quality application effortless.",
+        "show_cta": true,
+        "cta_label": "Shop The Buffer Brush",
+        "cta_link": "shopify://collections/all"
+      }
+    },
+    "reviews": {
+      "type": "drvn-reviews",
+      "blocks": {
+        "r1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "I've tried every brush on the market and nothing comes close. My foundation is literally seamless — my friends keep asking what filter I'm using. It's not a filter, it's The Buffer Brush.",
+            "reviewer_name": "Ashley M.",
+            "reviewer_location": "Los Angeles, CA"
+          }
+        },
+        "r2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "I was skeptical because I've been burned by 'game-changing' beauty tools before. But this is the real deal. The bristles are so soft and dense — my skin has never looked this good.",
+            "reviewer_name": "Priya K.",
+            "reviewer_location": "New York, NY"
+          }
+        },
+        "r3": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "Cut my morning routine in half. I used to spend 30 minutes blending and still not love the result. Now I'm done in 10 and I look like I got a professional makeup application.",
+            "reviewer_name": "Jordan T.",
+            "reviewer_location": "Miami, FL"
+          }
+        }
+      },
+      "block_order": ["r1", "r2", "r3"],
+      "settings": {
+        "eyebrow": "Real Results",
+        "title": "Women Are Obsessed",
+        "avg_score": "4.9",
+        "review_count": "2,847",
+        "show_cta": true,
+        "cta_label": "Read All Reviews",
+        "cta_link": "/pages/reviews"
+      }
+    },
+    "faq": {
+      "type": "drvn-faq",
+      "blocks": {
+        "q1": {
+          "type": "faq_item",
+          "settings": {
+            "question": "What makes The Buffer Brush different?",
+            "answer": "Ultra-dense, precision-tapered synthetic bristles that diffuse product evenly into your skin — not onto it. The dome shape creates an airbrushed finish that flat brushes simply can't achieve."
+          }
+        },
+        "q2": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Is it cruelty-free?",
+            "answer": "100%. The Buffer Brush uses exclusively synthetic bristles — no animal hair, ever. DRVN is committed to clean, ethical beauty at every level."
+          }
+        },
+        "q3": {
+          "type": "faq_item",
+          "settings": {
+            "question": "What's your return policy?",
+            "answer": "30-day satisfaction guarantee. If The Buffer Brush doesn't transform your routine, return it for a full refund — no questions asked."
+          }
+        }
+      },
+      "block_order": ["q1", "q2", "q3"],
+      "settings": {
+        "eyebrow": "Got Questions?",
+        "title": "Frequently Asked Questions",
+        "subtitle": ""
       }
     }
   },
   "order": [
-    "image_banner",
-    "rich_text",
-    "featured_collection",
-    "collage",
-    "video",
-    "multicolumn"
+    "announcement",
+    "marquee",
+    "hero",
+    "trust_badges",
+    "pain_points",
+    "featured_product",
+    "how_to_use",
+    "reviews",
+    "faq"
   ]
 }

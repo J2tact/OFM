@@ -1,0 +1,199 @@
+<div class="drvn-reviews">
+  <div class="drvn-reviews__inner">
+    <div class="drvn-section-header">
+      <span class="drvn-section-eyebrow">{{ section.settings.eyebrow }}</span>
+      <h2 class="drvn-section-title">{{ section.settings.title }}</h2>
+    </div>
+
+    <div class="drvn-reviews__aggregate">
+      <div class="drvn-reviews__avg-score">{{ section.settings.avg_score }}</div>
+      <div class="drvn-reviews__aggregate-detail">
+        <div class="drvn-stars">
+          <span class="drvn-star">★</span>
+          <span class="drvn-star">★</span>
+          <span class="drvn-star">★</span>
+          <span class="drvn-star">★</span>
+          <span class="drvn-star">★</span>
+        </div>
+        <span class="drvn-reviews__count">{{ section.settings.review_count }} verified reviews</span>
+      </div>
+    </div>
+
+    <div class="drvn-reviews__grid">
+      {%- for block in section.blocks -%}
+        <div class="drvn-review-card" {{ block.shopify_attributes }}>
+          <div class="drvn-review-card__stars drvn-stars">
+            {%- for i in (1..block.settings.rating) -%}
+              <span class="drvn-star">★</span>
+            {%- endfor -%}
+          </div>
+          <p class="drvn-review-card__text">"{{ block.settings.review_text }}"</p>
+          <div class="drvn-review-card__footer">
+            <div class="drvn-review-card__avatar">
+              {{ block.settings.reviewer_name | split: '' | first | upcase }}
+            </div>
+            <div>
+              <div class="drvn-review-card__name">{{ block.settings.reviewer_name }}</div>
+              <div class="drvn-review-card__meta">
+                {{ block.settings.reviewer_location }}
+                <span class="drvn-review-card__verified">· ✓ Verified</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+
+    {%- if section.settings.show_cta -%}
+      <div class="drvn-reviews__cta">
+        <a href="{{ section.settings.cta_link }}" class="button button--primary">{{ section.settings.cta_label }}</a>
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "DRVN Reviews",
+  "class": "drvn-reviews-section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Real Results"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Women Are Obsessed"
+    },
+    {
+      "type": "text",
+      "id": "avg_score",
+      "label": "Average Score",
+      "default": "4.9"
+    },
+    {
+      "type": "text",
+      "id": "review_count",
+      "label": "Review Count",
+      "default": "2,847"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_cta",
+      "label": "Show CTA",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "cta_label",
+      "label": "CTA Label",
+      "default": "Read All Reviews"
+    },
+    {
+      "type": "url",
+      "id": "cta_link",
+      "label": "CTA Link"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "review",
+      "name": "Review",
+      "settings": [
+        {
+          "type": "range",
+          "id": "rating",
+          "label": "Star Rating",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "default": 5
+        },
+        {
+          "type": "textarea",
+          "id": "review_text",
+          "label": "Review Text",
+          "default": "This brush is unlike anything I've ever used. My foundation looks airbrushed every single time."
+        },
+        {
+          "type": "text",
+          "id": "reviewer_name",
+          "label": "Reviewer Name",
+          "default": "Ashley M."
+        },
+        {
+          "type": "text",
+          "id": "reviewer_location",
+          "label": "Location",
+          "default": "Los Angeles, CA"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "DRVN Reviews",
+      "blocks": [
+        {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "I've tried every brush on the market and nothing comes close. My foundation is literally seamless — my friends keep asking what filter I'm using. It's not a filter, it's The Buffer Brush.",
+            "reviewer_name": "Ashley M.",
+            "reviewer_location": "Los Angeles, CA"
+          }
+        },
+        {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "I was skeptical at first because I've been burned by 'game-changing' beauty tools before. But this is the real deal. The bristles are so soft and dense, my skin has never looked this good.",
+            "reviewer_name": "Priya K.",
+            "reviewer_location": "New York, NY"
+          }
+        },
+        {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "Cut my morning routine in half. I used to spend 30 minutes blending and still not love the result. Now I'm done in 10 and I look like I got a professional makeup application.",
+            "reviewer_name": "Jordan T.",
+            "reviewer_location": "Miami, FL"
+          }
+        },
+        {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "The quality is insane for the price. Feels like a high-end Sephora brush. I've had it for 3 months and it hasn't shed a single bristle. Worth every penny and then some.",
+            "reviewer_name": "Samantha L.",
+            "reviewer_location": "Chicago, IL"
+          }
+        },
+        {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "As a makeup artist I'm very picky about my tools. This brush has made it into my professional kit. Clients always ask what I'm using because their skin looks so flawless.",
+            "reviewer_name": "Maria R.",
+            "reviewer_location": "Houston, TX"
+          }
+        },
+        {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "Bought this on a whim and it's now the one product I'd never give up. The difference in my makeup before and after is shocking. My pores are practically invisible.",
+            "reviewer_name": "Emily C.",
+            "reviewer_location": "Atlanta, GA"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

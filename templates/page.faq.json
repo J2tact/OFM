@@ -1,0 +1,150 @@
+{
+  "sections": {
+    "hero": {
+      "type": "rich-text",
+      "blocks": {
+        "eyebrow": {
+          "type": "text",
+          "settings": {
+            "text": "<p style=\"letter-spacing:0.2em;text-transform:uppercase;font-size:1.2rem;color:#B87A5A;font-weight:600;\">Got Questions?</p>"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Frequently Asked Questions",
+            "heading_size": "h1"
+          }
+        },
+        "subtext": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Everything you need to know about The Buffer Brush. Can't find your answer? <a href=\"/pages/contact\">Contact us</a> — we reply within 24 hours.</p>"
+          }
+        }
+      },
+      "block_order": ["eyebrow", "heading", "subtext"],
+      "settings": {
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "faq_main": {
+      "type": "drvn-faq",
+      "blocks": {
+        "q1": {
+          "type": "faq_item",
+          "settings": {
+            "question": "What makes The Buffer Brush different from other brushes?",
+            "answer": "The Buffer Brush features ultra-dense, precision-tapered synthetic bristles that diffuse product evenly into your skin — not soak it up. The dome shape and bristle density create an airbrushed finish that flat or fluffy brushes simply cannot achieve. It's the difference between painting on makeup and blending it seamlessly into your skin."
+          }
+        },
+        "q2": {
+          "type": "faq_item",
+          "settings": {
+            "question": "What products can I use with The Buffer Brush?",
+            "answer": "The Buffer Brush works beautifully with liquid foundation, cream foundation, BB cream, CC cream, tinted moisturizer, and even loose or pressed powder. Its versatile design adapts to both sheer, skin-like finishes and full-coverage glam looks."
+          }
+        },
+        "q3": {
+          "type": "faq_item",
+          "settings": {
+            "question": "How do I clean The Buffer Brush?",
+            "answer": "Rinse the bristles with lukewarm water, apply a small amount of brush cleaner or gentle shampoo, and swirl gently in your palm. Rinse thoroughly and reshape the bristles. Lay flat or hang upside down to dry — never dry upright or the water can damage the ferrule. We recommend cleaning after every 3–5 uses to maintain performance and hygiene."
+          }
+        },
+        "q4": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Is The Buffer Brush cruelty-free?",
+            "answer": "100%. The Buffer Brush is made with exclusively synthetic bristles — no animal hair, ever. DRVN is committed to clean, ethical beauty at every level of production."
+          }
+        },
+        "q5": {
+          "type": "faq_item",
+          "settings": {
+            "question": "How long will The Buffer Brush last?",
+            "answer": "With proper care, The Buffer Brush is designed to last 12–18 months with daily use. The bristles are hand-assembled for density and durability — significantly longer-lasting than mass-produced alternatives. Many customers report using theirs for over 2 years."
+          }
+        },
+        "q6": {
+          "type": "faq_item",
+          "settings": {
+            "question": "What is your return policy?",
+            "answer": "We offer a 30-day satisfaction guarantee. If The Buffer Brush doesn't transform your makeup routine, return it for a full refund — no questions asked. Your satisfaction is our priority and we stand behind every single product."
+          }
+        },
+        "q7": {
+          "type": "faq_item",
+          "settings": {
+            "question": "How long does shipping take?",
+            "answer": "Standard shipping is 3–5 business days within the US. Express shipping (1–2 business days) is available at checkout. All orders are processed and ship within 24 hours on business days. You'll receive a tracking number via email as soon as your order ships."
+          }
+        },
+        "q8": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Do you ship internationally?",
+            "answer": "Yes! We ship to most countries worldwide. International shipping typically takes 7–14 business days. Shipping costs and customs duties vary by country and will be calculated at checkout."
+          }
+        },
+        "q9": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Is it suitable for sensitive skin?",
+            "answer": "Yes. The ultra-soft synthetic bristles are gentle enough for even the most sensitive skin types. Unlike natural hair brushes, synthetic bristles don't trap bacteria and are hypoallergenic. Many dermatologists recommend synthetic brushes for sensitive skin."
+          }
+        },
+        "q10": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Can I use it for powder products too?",
+            "answer": "Absolutely. While The Buffer Brush excels at liquid and cream formulas, it also works brilliantly for setting powders, bronzers, and even baking. The dense bristles create a flawless, buildable application with any formula."
+          }
+        }
+      },
+      "block_order": ["q1", "q2", "q3", "q4", "q5", "q6", "q7", "q8", "q9", "q10"],
+      "settings": {
+        "eyebrow": "",
+        "title": "",
+        "subtitle": ""
+      }
+    },
+    "cta": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Still have a question?",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We're real people who love makeup and love helping. Reach out and we'll get back to you within 24 hours.</p>"
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Contact Us",
+            "button_link": "/pages/contact",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": ["heading", "text", "button"],
+      "settings": {
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    }
+  },
+  "order": ["hero", "faq_main", "cta"]
+}

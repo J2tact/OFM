@@ -1,0 +1,159 @@
+{
+  "sections": {
+    "hero": {
+      "type": "rich-text",
+      "blocks": {
+        "eyebrow": {
+          "type": "text",
+          "settings": {
+            "text": "<p style=\"letter-spacing:0.2em;text-transform:uppercase;font-size:1.2rem;color:#B87A5A;font-weight:600;\">Real Results</p>"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "What Women Are Saying",
+            "heading_size": "h1"
+          }
+        },
+        "subtext": {
+          "type": "text",
+          "settings": {
+            "text": "<p>★★★★★ &nbsp; 4.9 out of 5 &nbsp; · &nbsp; 2,847 verified reviews</p>"
+          }
+        }
+      },
+      "block_order": ["eyebrow", "heading", "subtext"],
+      "settings": {
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "reviews_full": {
+      "type": "drvn-reviews",
+      "blocks": {
+        "r1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "I've tried every brush on the market and nothing comes close. My foundation is literally seamless — my friends keep asking what filter I'm using. It's not a filter, it's The Buffer Brush.",
+            "reviewer_name": "Ashley M.",
+            "reviewer_location": "Los Angeles, CA"
+          }
+        },
+        "r2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "I was skeptical because I've been burned by 'game-changing' beauty tools before. But this is the real deal. The bristles are so soft and dense — my skin has never looked this good.",
+            "reviewer_name": "Priya K.",
+            "reviewer_location": "New York, NY"
+          }
+        },
+        "r3": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "Cut my morning routine in half. 30 minutes used to be my baseline and I still wasn't happy. Now I'm done in 10 and I look like I got a professional makeup application.",
+            "reviewer_name": "Jordan T.",
+            "reviewer_location": "Miami, FL"
+          }
+        },
+        "r4": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "The quality is insane for the price. Feels like a high-end brush you'd pay triple for at Sephora. I've had it for 3 months and it hasn't shed a single bristle. Worth every penny.",
+            "reviewer_name": "Samantha L.",
+            "reviewer_location": "Chicago, IL"
+          }
+        },
+        "r5": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "As a makeup artist I'm very picky about my tools. This brush has made it into my professional kit. Clients always ask what I'm using because their skin looks so flawless. I've ordered 6.",
+            "reviewer_name": "Maria R.",
+            "reviewer_location": "Houston, TX"
+          }
+        },
+        "r6": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "Bought this on a whim and it's now the one product I'd never give up. The difference before and after is shocking. My pores are practically invisible, my skin looks airbrushed all day.",
+            "reviewer_name": "Emily C.",
+            "reviewer_location": "Atlanta, GA"
+          }
+        },
+        "r7": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "I have sensitive, acne-prone skin and was nervous about a new brush. The synthetic bristles are so gentle and clean easily. My skin has actually improved since switching to this brush.",
+            "reviewer_name": "Taylor B.",
+            "reviewer_location": "Seattle, WA"
+          }
+        },
+        "r8": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "I got this as a gift and immediately ordered 3 more for my friends. We've all become obsessed. We send each other before/after photos constantly. Life-changing sounds dramatic but it's accurate.",
+            "reviewer_name": "Nicole S.",
+            "reviewer_location": "Denver, CO"
+          }
+        },
+        "r9": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review_text": "I'm 52 and finding makeup tools that work with mature skin is hard. This brush doesn't settle into fine lines like sponges do. It gives me a smooth, youthful finish I haven't had in years.",
+            "reviewer_name": "Linda P.",
+            "reviewer_location": "Phoenix, AZ"
+          }
+        }
+      },
+      "block_order": ["r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8", "r9"],
+      "settings": {
+        "eyebrow": "",
+        "title": "",
+        "avg_score": "4.9",
+        "review_count": "2,847",
+        "show_cta": false,
+        "cta_label": "",
+        "cta_link": ""
+      }
+    },
+    "cta": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Join 2,847 Women Who Found Their Perfect Brush",
+            "heading_size": "h2"
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop The Buffer Brush",
+            "button_link": "shopify://collections/all",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": ["heading", "button"],
+      "settings": {
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    }
+  },
+  "order": ["hero", "reviews_full", "cta"]
+}

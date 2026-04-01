@@ -1,0 +1,152 @@
+{
+  "sections": {
+    "hero": {
+      "type": "rich-text",
+      "blocks": {
+        "eyebrow": {
+          "type": "text",
+          "settings": {
+            "text": "<p style=\"letter-spacing:0.2em;text-transform:uppercase;font-size:1.2rem;color:#B87A5A;font-weight:600;\">The Technique</p>"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "How to Use The Buffer Brush",
+            "heading_size": "h1"
+          }
+        },
+        "subtext": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Professional results in under 60 seconds. No tutorials needed — just follow these three steps.</p>"
+          }
+        }
+      },
+      "block_order": ["eyebrow", "heading", "subtext"],
+      "settings": {
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "steps": {
+      "type": "drvn-how-to-use",
+      "blocks": {
+        "step1": {
+          "type": "step",
+          "settings": {
+            "title": "Prep Your Skin",
+            "text": "Start with clean, moisturized skin. Apply your primer if you use one and allow it to set for 30–60 seconds. The Buffer Brush performs best on a smooth, hydrated base."
+          }
+        },
+        "step2": {
+          "type": "step",
+          "settings": {
+            "title": "Apply Your Foundation",
+            "text": "Pump or dot your foundation directly onto your skin — or onto the back of your hand. Start at the center of your face and work outward for the most natural finish."
+          }
+        },
+        "step3": {
+          "type": "step",
+          "settings": {
+            "title": "Buff in Circles",
+            "text": "Using small, fast circular motions, buff the foundation into your skin. The ultra-dense bristles diffuse product seamlessly. Work section by section until you achieve your desired coverage."
+          }
+        }
+      },
+      "block_order": ["step1", "step2", "step3"],
+      "settings": {
+        "eyebrow": "Step by Step",
+        "title": "The 3-Step Routine",
+        "subtitle": "",
+        "show_cta": true,
+        "cta_label": "Shop The Buffer Brush",
+        "cta_link": "shopify://collections/all"
+      }
+    },
+    "pro_tips": {
+      "type": "multicolumn",
+      "blocks": {
+        "tip1": {
+          "type": "column",
+          "settings": {
+            "title": "Pro Tip #1",
+            "text": "<p>For a more natural look, apply foundation in thin layers. Build up gradually — it's much easier to add coverage than to remove it.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "tip2": {
+          "type": "column",
+          "settings": {
+            "title": "Pro Tip #2",
+            "text": "<p>Damp bristles create a sheerer, more skin-like finish. Mist the brush lightly with setting spray before use for a dewy, fresh look.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "tip3": {
+          "type": "column",
+          "settings": {
+            "title": "Pro Tip #3",
+            "text": "<p>Use the edge of the brush around your nose and eyes for precision. The dome shape is versatile — the tip gives you detailed control where you need it.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": ["tip1", "tip2", "tip3"],
+      "settings": {
+        "title": "Pro Tips from Makeup Artists",
+        "heading_size": "h2",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "swipe_on_mobile": false,
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "faq": {
+      "type": "drvn-faq",
+      "blocks": {
+        "q1": {
+          "type": "faq_item",
+          "settings": {
+            "question": "What foundation formulas work best?",
+            "answer": "The Buffer Brush works with all liquid and cream formulas. Medium-to-full coverage foundations show the most dramatic results. For very thin, serum-like foundations, use a slightly wetter technique (lightly mist the brush first)."
+          }
+        },
+        "q2": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Can I use it for powder products?",
+            "answer": "Yes — the Buffer Brush works beautifully with setting powders and bronzers. The dense bristles buff powder in for a seamless, natural finish without the heavy powder look."
+          }
+        },
+        "q3": {
+          "type": "faq_item",
+          "settings": {
+            "question": "How do I avoid streaks?",
+            "answer": "Use circular buffing motions (not back-and-forth strokes). Work in small sections, buffing fully before moving on. Always blend outward toward your hairline and jawline to avoid harsh edges."
+          }
+        }
+      },
+      "block_order": ["q1", "q2", "q3"],
+      "settings": {
+        "eyebrow": "Technique FAQ",
+        "title": "Common Questions About Application",
+        "subtitle": ""
+      }
+    }
+  },
+  "order": ["hero", "steps", "pro_tips", "faq"]
+}

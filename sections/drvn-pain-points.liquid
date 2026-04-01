@@ -1,0 +1,138 @@
+<div class="drvn-pain-points">
+  <div class="drvn-pain-points__header">
+    <span class="drvn-pain-points__eyebrow">{{ section.settings.eyebrow }}</span>
+    <h2 class="drvn-pain-points__title">{{ section.settings.title }}</h2>
+    <p class="drvn-pain-points__subtitle">{{ section.settings.subtitle }}</p>
+  </div>
+
+  <div class="drvn-pain-points__grid">
+    {%- for block in section.blocks -%}
+      {%- if block.type == 'pain_point' -%}
+        <div class="drvn-pain-card" {{ block.shopify_attributes }}>
+          <span class="drvn-pain-card__emoji">{{ block.settings.emoji }}</span>
+          <h3 class="drvn-pain-card__title">{{ block.settings.title }}</h3>
+          <p class="drvn-pain-card__text">{{ block.settings.text }}</p>
+        </div>
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+
+  {%- for block in section.blocks -%}
+    {%- if block.type == 'solution' -%}
+      <div class="drvn-pain-solution" {{ block.shopify_attributes }}>
+        <h3 class="drvn-pain-solution__title">{{ block.settings.title }}</h3>
+        <p class="drvn-pain-solution__text">{{ block.settings.text }}</p>
+      </div>
+    {%- endif -%}
+  {%- endfor -%}
+</div>
+
+{% schema %}
+{
+  "name": "DRVN Pain Points",
+  "class": "drvn-pain-section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow Text",
+      "default": "Sound Familiar?"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Section Title",
+      "default": "Your Makeup Routine Is Harder Than It Needs To Be"
+    },
+    {
+      "type": "textarea",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "Most brushes weren't designed to actually blend. The Buffer Brush was."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pain_point",
+      "name": "Pain Point",
+      "settings": [
+        {
+          "type": "text",
+          "id": "emoji",
+          "label": "Emoji",
+          "default": "😩"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Streaky, Uneven Foundation"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Description",
+          "default": "You apply your foundation and somehow it still looks patchy. Lines, streaks, and visible brush marks that no amount of blending fixes."
+        }
+      ]
+    },
+    {
+      "type": "solution",
+      "name": "Solution Block",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "There's a better way."
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text",
+          "default": "The Buffer Brush was engineered with ultra-dense, tapered bristles that buff foundation into skin — not onto it. Airbrushed, seamless coverage in under 60 seconds."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "DRVN Pain Points",
+      "blocks": [
+        {
+          "type": "pain_point",
+          "settings": {
+            "emoji": "😩",
+            "title": "Streaky, Uneven Foundation",
+            "text": "You apply your foundation and it still looks patchy. Lines, streaks, and visible brush marks that no amount of blending fixes."
+          }
+        },
+        {
+          "type": "pain_point",
+          "settings": {
+            "emoji": "💸",
+            "title": "Wasting Expensive Product",
+            "text": "Cheap brushes absorb your foundation like a sponge — you're literally paying more per application just because your brush is wrong."
+          }
+        },
+        {
+          "type": "pain_point",
+          "settings": {
+            "emoji": "⏱️",
+            "title": "25 Minutes to Look 'Okay'",
+            "text": "You're blending, buffing, layering — and still not getting that flawless, professional finish. You deserve better results in less time."
+          }
+        },
+        {
+          "type": "solution",
+          "settings": {
+            "title": "There's a better way.",
+            "text": "The Buffer Brush was engineered with ultra-dense, tapered bristles that buff foundation into skin — not onto it. Airbrushed, seamless coverage in under 60 seconds."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,150 @@
+<div class="drvn-faq">
+  <div class="drvn-faq__inner">
+    <div class="drvn-section-header">
+      <span class="drvn-section-eyebrow">{{ section.settings.eyebrow }}</span>
+      <h2 class="drvn-section-title">{{ section.settings.title }}</h2>
+      {%- if section.settings.subtitle != blank -%}
+        <p class="drvn-section-subtitle">{{ section.settings.subtitle }}</p>
+      {%- endif -%}
+    </div>
+
+    <div class="drvn-faq__list">
+      {%- for block in section.blocks -%}
+        <div class="drvn-faq__item" {{ block.shopify_attributes }}>
+          <button
+            class="drvn-faq__question"
+            aria-expanded="false"
+            aria-controls="faq-answer-{{ section.id }}-{{ forloop.index }}"
+          >
+            {{ block.settings.question }}
+            <svg class="drvn-faq__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+          </button>
+          <div class="drvn-faq__answer" id="faq-answer-{{ section.id }}-{{ forloop.index }}">
+            <p>{{ block.settings.answer }}</p>
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+
+<script>
+  (function() {
+    var faqSection = document.currentScript.closest('.drvn-faq') || document.querySelector('.drvn-faq');
+    if (!faqSection) return;
+    faqSection.querySelectorAll('.drvn-faq__question').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var expanded = this.getAttribute('aria-expanded') === 'true';
+        var answer = document.getElementById(this.getAttribute('aria-controls'));
+        this.setAttribute('aria-expanded', !expanded);
+        answer.classList.toggle('is-open', !expanded);
+      });
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "DRVN FAQ",
+  "class": "drvn-faq-section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Got Questions?"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Frequently Asked Questions"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": ""
+    }
+  ],
+  "blocks": [
+    {
+      "type": "faq_item",
+      "name": "FAQ Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "question",
+          "label": "Question",
+          "default": "What makes The Buffer Brush different?"
+        },
+        {
+          "type": "textarea",
+          "id": "answer",
+          "label": "Answer",
+          "default": "The Buffer Brush features ultra-dense, precision-tapered synthetic bristles that are designed to diffuse product evenly across the skin — not soak it up. The result is a seamless, airbrushed finish that conventional brushes simply can't achieve."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "DRVN FAQ",
+      "blocks": [
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "What makes The Buffer Brush different from other brushes?",
+            "answer": "The Buffer Brush features ultra-dense, precision-tapered synthetic bristles that diffuse product evenly across the skin — not soak it up. The dome shape and bristle density create an airbrushed finish that flat or fluffy brushes simply cannot achieve."
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "What products can I use with The Buffer Brush?",
+            "answer": "The Buffer Brush works beautifully with liquid foundation, cream foundation, BB cream, CC cream, tinted moisturizer, and even loose or pressed powder. Its versatile design adapts to both light coverage and full-glam looks."
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "How do I clean The Buffer Brush?",
+            "answer": "Rinse the bristles with lukewarm water, apply a small amount of brush cleaner or gentle shampoo, and swirl gently in your palm. Rinse thoroughly and reshape the bristles. Lay flat or hang upside down to dry. We recommend cleaning after every 3–5 uses to maintain performance."
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "Is The Buffer Brush cruelty-free?",
+            "answer": "100%. The Buffer Brush is made with exclusively synthetic bristles — no animal hair, ever. DRVN is committed to clean, ethical beauty at every level."
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "How long will it last?",
+            "answer": "With proper care, The Buffer Brush is designed to last 12–18 months with daily use. The bristles are hand-assembled for density and durability — significantly longer-lasting than mass-produced alternatives."
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "What is your return policy?",
+            "answer": "We offer a 30-day satisfaction guarantee. If The Buffer Brush doesn't transform your makeup routine, return it for a full refund — no questions asked. Your satisfaction is our priority."
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "How long does shipping take?",
+            "answer": "Standard shipping is 3–5 business days within the US. Express shipping (1–2 business days) is available at checkout. All orders ship within 24 hours on business days."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
