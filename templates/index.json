@@ -7,14 +7,14 @@
           "type": "announcement",
           "settings": {
             "text": "🚚 Free Shipping on All Orders  ·  Limited Stock — Order Today",
-            "link": ""
+            "link": "/collections/all"
           }
         },
         "msg2": {
           "type": "announcement",
           "settings": {
             "text": "⭐⭐⭐⭐⭐  Rated 4.9 by 2,800+ Women  ·  30-Day Money-Back Guarantee",
-            "link": ""
+            "link": "/pages/reviews"
           }
         }
       },
@@ -62,7 +62,7 @@
           "type": "buttons",
           "settings": {
             "button_label_1": "Shop The Buffer Brush",
-            "button_link_1": "shopify://collections/all",
+            "button_link_1": "/collections/all",
             "button_style_secondary_1": false,
             "button_label_2": "See How It Works",
             "button_link_2": "/pages/how-to-use",
@@ -198,7 +198,7 @@
         "subtitle": "No tutorials needed. The Buffer Brush makes professional-quality application effortless.",
         "show_cta": true,
         "cta_label": "Shop The Buffer Brush",
-        "cta_link": "shopify://collections/all"
+        "cta_link": "/collections/all"
       }
     },
     "reviews": {
