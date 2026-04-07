@@ -220,23 +220,16 @@ competitor-analysis <url>
 
 ## MCP Tools
 
-### Playwright (Browser Automation)
+### Playwright (`@playwright/mcp` — Official Microsoft Package)
 - Test store layouts across viewports
 - Take screenshots for comparison
 - Verify live changes render correctly
 - Automate mobile/desktop testing
 
-### ByteRover (Persistent Memory)
-- Track CRO decisions and rationale
-- Store A/B test results over time
-- Remember what's been tested and outcomes
-- Build institutional knowledge
-
-### Humanizer (Text Cleanup)
-- Polish store copy to sound natural
-- Remove corporate-speak
-- Match DRVN brand voice (confident, specific, outcome-led)
-- A/B test copy variations
+### Context7 (`@upstash/context7-mcp` — by Upstash)
+- Context and token optimization for efficient agent usage
+- Fetch up-to-date documentation for libraries and frameworks
+- Reduce hallucination by grounding responses in real docs
 
 ---
 

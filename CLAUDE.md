@@ -194,9 +194,8 @@ Avoid modifying these unless absolutely necessary:
 - Always use real product images when possible
 
 ### MCP Tools Available
-- **Playwright** — Browser automation for testing layouts and taking screenshots
-- **ByteRover** — Persistent memory for tracking CRO decisions and A/B test results
-- **Humanizer** — Text cleanup to make copy sound natural, not corporate
+- **Playwright** (`@playwright/mcp`) — Browser automation for testing layouts and taking screenshots (official Microsoft package)
+- **Context7** (`@upstash/context7-mcp`) — Context and token optimization for efficient agent usage (by Upstash)
 
 ### Conversion Targets
 
