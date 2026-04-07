@@ -1,0 +1,75 @@
+{%- comment -%}
+  DRVN Sticky Add-to-Cart — Mobile Only
+  Shows a fixed bar at the bottom of the screen on mobile product pages.
+  CSS already defined in drvn-custom.css (.drvn-sticky-atc)
+{%- endcomment -%}
+
+{%- if product != blank -%}
+  <div class="drvn-sticky-atc" id="drvn-sticky-atc">
+    <div class="drvn-sticky-atc__info">
+      <div class="drvn-sticky-atc__name">{{ product.title }}</div>
+      <div class="drvn-sticky-atc__price">{{ product.selected_or_first_available_variant.price | money }}</div>
+    </div>
+
+    {%- form 'product', product, id: 'drvn-sticky-atc-form' -%}
+      <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+      <button
+        type="submit"
+        name="add"
+        class="drvn-sticky-atc__btn"
+        {% if product.selected_or_first_available_variant.available == false %}disabled{% endif %}
+      >
+        {%- if product.selected_or_first_available_variant.available -%}
+          Add to Cart
+        {%- else -%}
+          Sold Out
+        {%- endif -%}
+      </button>
+    {%- endform -%}
+  </div>
+
+  <script>
+    // Only show sticky ATC after scrolling past the main Add to Cart button
+    (function() {
+      var stickyBar = document.getElementById('drvn-sticky-atc');
+      if (!stickyBar) return;
+
+      var mainForm = document.querySelector('.product-form__submit, .shopify-product-form [type="submit"]');
+      if (!mainForm) {
+        // If no main ATC found, show sticky bar after scrolling 600px
+        var fallbackThreshold = 600;
+        window.addEventListener('scroll', function() {
+          if (window.scrollY > fallbackThreshold) {
+            stickyBar.classList.add('is-visible');
+          } else {
+            stickyBar.classList.remove('is-visible');
+          }
+        }, { passive: true });
+        return;
+      }
+
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            stickyBar.classList.remove('is-visible');
+          } else {
+            stickyBar.classList.add('is-visible');
+          }
+        });
+      }, { threshold: 0 });
+
+      observer.observe(mainForm);
+    })();
+  </script>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "DRVN Sticky ATC",
+  "limit": 1,
+  "enabled_on": {
+    "templates": ["product"]
+  },
+  "settings": []
+}
+{% endschema %}

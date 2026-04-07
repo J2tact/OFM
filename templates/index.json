@@ -198,7 +198,7 @@
         "subtitle": "No tutorials needed. The Buffer Brush makes professional-quality application effortless.",
         "show_cta": true,
         "cta_label": "Shop The Buffer Brush",
-        "cta_link": "shopify://collections/all"
+        "cta_link": "/collections/all"
       }
     },
     "reviews": {

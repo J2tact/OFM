@@ -53,6 +53,39 @@ h1, h2, h3, .h1, .h2, .h3 {
 }
 
 /* ----------------------------------------------------------
+   CART ICON — ALWAYS VISIBLE
+   ---------------------------------------------------------- */
+.header__icon--cart {
+  display: flex !important;
+  align-items: center;
+  color: var(--drvn-charcoal);
+}
+
+.header__icon--cart .icon,
+.header__icon--cart .svg-wrapper {
+  display: inline-flex;
+  width: 2.4rem;
+  height: 2.4rem;
+}
+
+.header__icon--cart:hover {
+  color: var(--drvn-rose-gold);
+}
+
+.cart-count-bubble {
+  background-color: var(--drvn-rose-gold);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  min-width: 1.8rem;
+  height: 1.8rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ----------------------------------------------------------
    BUTTON OVERRIDES
    ---------------------------------------------------------- */
 .button,
@@ -254,7 +287,7 @@ button[type="submit"].button {
   line-height: 1.7;
 }
 
-@media (max-width: 899px) {
+@media (max-width: 749px) {
   .drvn-pain-points__grid {
     grid-template-columns: 1fr;
     max-width: 480px;
@@ -501,7 +534,7 @@ button[type="submit"].button {
   text-align: center;
 }
 
-@media (max-width: 899px) {
+@media (max-width: 749px) {
   .drvn-reviews__grid {
     grid-template-columns: 1fr;
     max-width: 480px;
@@ -752,6 +785,11 @@ button[type="submit"].button {
 @media (max-width: 749px) {
   .drvn-sticky-atc {
     display: flex;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+  }
+  .drvn-sticky-atc.is-visible {
+    transform: translateY(0);
   }
 }
 
@@ -880,4 +918,16 @@ button[type="submit"].button {
 @keyframes drvn-marquee-scroll {
   0% { transform: translateX(0); }
   100% { transform: translateX(-50%); }
+}
+
+@media (max-width: 749px) {
+  .drvn-marquee {
+    padding: 1rem 0;
+  }
+  .drvn-marquee__item {
+    font-size: 0.9rem;
+    padding: 0 1.5rem;
+    gap: 0.8rem;
+    letter-spacing: 0.1em;
+  }
 }

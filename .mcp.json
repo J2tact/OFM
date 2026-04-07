@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "playwright-browser-automation": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/mcp-playwright"],
+      "description": "Browser automation for testing store layouts, taking screenshots, and verifying live changes"
+    },
+    "byterover": {
+      "command": "npx",
+      "args": ["-y", "byterover-mcp"],
+      "description": "Persistent local memory for tracking CRO decisions, A/B test results, and design learnings"
+    },
+    "ai-humanizer": {
+      "command": "npx",
+      "args": ["-y", "ai-humanizer-mcp"],
+      "description": "Text processing to make store copy sound natural and human, not corporate"
+    }
+  }
+}

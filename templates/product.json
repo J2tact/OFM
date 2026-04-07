@@ -185,6 +185,10 @@
         "cta_link": "/pages/reviews"
       }
     },
+    "sticky_atc": {
+      "type": "drvn-sticky-atc",
+      "settings": {}
+    },
     "faq": {
       "type": "drvn-faq",
       "blocks": {
@@ -223,6 +227,7 @@
     "trust_badges",
     "how_to_use",
     "reviews",
-    "faq"
+    "faq",
+    "sticky_atc"
   ]
 }
