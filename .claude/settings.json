@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(shopify theme dev*)",
+      "Bash(shopify theme push*)",
+      "Bash(git add*)",
+      "Bash(git commit*)",
+      "Bash(git push*)",
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git checkout*)",
+      "Bash(git branch*)",
+      "Bash(git fetch*)",
+      "Bash(git pull*)",
+      "Bash(ls*)",
+      "Bash(cat*)"
+    ]
+  }
+}
