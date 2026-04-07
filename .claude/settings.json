@@ -3,6 +3,8 @@
     "allow": [
       "Bash(shopify theme dev*)",
       "Bash(shopify theme push*)",
+      "Bash(shopify theme pull*)",
+      "Bash(shopify theme list*)",
       "Bash(git add*)",
       "Bash(git commit*)",
       "Bash(git push*)",
@@ -13,8 +15,29 @@
       "Bash(git branch*)",
       "Bash(git fetch*)",
       "Bash(git pull*)",
+      "Bash(git merge*)",
       "Bash(ls*)",
-      "Bash(cat*)"
+      "Bash(cat*)",
+      "Bash(npm *)",
+      "Bash(npx *)",
+      "Read",
+      "Write",
+      "Edit",
+      "Glob",
+      "Grep",
+      "mcp__github__create_pull_request",
+      "mcp__github__merge_pull_request",
+      "mcp__github__list_pull_requests",
+      "mcp__github__pull_request_read",
+      "mcp__github__list_branches",
+      "mcp__github__list_commits",
+      "mcp__github__create_branch",
+      "mcp__github__add_issue_comment",
+      "mcp__github__issue_read",
+      "mcp__github__list_issues",
+      "mcp__github__get_file_contents",
+      "mcp__github__push_files",
+      "mcp__github__search_code"
     ]
   }
 }
