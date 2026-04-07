@@ -7,14 +7,14 @@
           "type": "announcement",
           "settings": {
             "text": "🚚 Free Shipping on All Orders  ·  Limited Stock — Order Today",
-            "link": ""
+            "link": "/products/the-buffer-brush"
           }
         },
         "msg2": {
           "type": "announcement",
           "settings": {
             "text": "⭐⭐⭐⭐⭐  Rated 4.9 by 2,800+ Women  ·  30-Day Money-Back Guarantee",
-            "link": ""
+            "link": "/pages/reviews"
           }
         }
       },
@@ -62,7 +62,7 @@
           "type": "buttons",
           "settings": {
             "button_label_1": "Shop The Buffer Brush",
-            "button_link_1": "shopify://collections/all",
+            "button_link_1": "shopify://products/the-buffer-brush",
             "button_style_secondary_1": false,
             "button_label_2": "See How It Works",
             "button_link_2": "/pages/how-to-use",
