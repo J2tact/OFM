@@ -3,6 +3,15 @@
 
 **Full specs in `website-prd.md`. This is the pocket cheat sheet.**
 
+## Compact Instructions
+When compacting, preserve: file paths, design tokens, conversion targets, and current task progress. Drop verbose explanations.
+
+## Usage Optimization
+- Use `/effort low` for simple edits, `/effort high` for complex analysis
+- Use `/compact` when sessions get long
+- Use `/clear` between unrelated tasks
+- Delegate research to subagents with `model: haiku`
+
 ---
 
 ## Project Summary
