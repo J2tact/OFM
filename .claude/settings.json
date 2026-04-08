@@ -1,6 +1,7 @@
 {
   "model": "sonnet",
-  "effortLevel": "auto",
+  "effortLevel": "medium",
+  "autoCompactWindow": 150000,
   "permissions": {
     "allow": [
       "Bash(shopify *)",
@@ -20,6 +21,30 @@
       "mcp__github__*",
       "mcp__playwright__*",
       "mcp__context7__*"
+    ]
+  },
+  "hooks": {
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"hookSpecificOutput\":{\"hookEventName\":\"PreCompact\",\"additionalContext\":\"PRESERVE: current task progress, file paths changed, design tokens, Shopify theme IDs, git branch names, and any error messages. DROP: verbose tool output, long file contents, repeated explanations.\"}}'",
+            "statusMessage": "Optimizing context for compaction..."
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"systemMessage\":\"Token optimization active: model=sonnet, effort=medium, autoCompact=150k. Use /effort low for simple edits, /effort high for complex analysis, /compact to compress manually, /clear between unrelated tasks.\"}'",
+            "statusMessage": "Loading optimization settings..."
+          }
+        ]
+      }
     ]
   }
 }
