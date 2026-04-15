@@ -1,0 +1,92 @@
+<div class="testimonials" style="--accent-gold: {{ section.settings.accent_color }};">
+  <div class="testimonials-container">
+    <div class="testimonial-card">
+      <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+      <p class="testimonial-quote">"I've spent $300 on foundations. Turns out I just needed a better brush. This thing is insane."</p>
+      <p class="testimonial-author">— Jamie R.</p>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+      <p class="testimonial-quote">"My makeup artist friend asked what brush I was using. She couldn't believe it."</p>
+      <p class="testimonial-author">— Tiffany L.</p>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+      <p class="testimonial-quote">"My foundation looks like skin. Actual skin. Not a mask."</p>
+      <p class="testimonial-author">— Daniella K.</p>
+    </div>
+  </div>
+</div>
+
+{% stylesheet %}
+  .testimonials {
+    width: 100%;
+    padding: 80px 20px;
+    background: #FAF7F2;
+  }
+
+  .testimonials-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+
+  .testimonial-card {
+    background: white;
+    padding: 32px;
+    border-radius: 4px;
+    border-top: 3px solid var(--accent-gold);
+  }
+
+  .testimonial-stars {
+    font-size: 14px;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .testimonial-quote {
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0 0 16px 0;
+    color: #0D0D0D;
+    font-style: italic;
+  }
+
+  .testimonial-author {
+    font-size: 13px;
+    font-weight: 700;
+    margin: 0;
+    color: #666;
+  }
+
+  @media (max-width: 768px) {
+    .testimonials-container {
+      grid-template-columns: 1fr;
+    }
+
+    .testimonial-card {
+      padding: 24px;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Testimonials",
+  "settings": [
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent color",
+      "default": "#C9A96E"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Testimonials"
+    }
+  ]
+}
+{% endschema %}

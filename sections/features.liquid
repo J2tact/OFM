@@ -1,0 +1,112 @@
+<div class="features" style="--accent-gold: {{ section.settings.accent_color }};">
+  <div class="features-container">
+    <div class="feature-card">
+      <div class="feature-icon">🖌️</div>
+      <h4 class="feature-title">Fluffy Dome Design</h4>
+      <p class="feature-desc">Buffs foundation seamlessly into skin</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🌿</div>
+      <h4 class="feature-title">Bamboo Handle</h4>
+      <p class="feature-desc">Sustainable, lightweight, premium grip</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">✨</div>
+      <h4 class="feature-title">Airbrush Finish</h4>
+      <p class="feature-desc">Professional results at home</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🚫</div>
+      <h4 class="feature-title">Zero Cakey Buildup</h4>
+      <p class="feature-desc">Dense bristles blend without absorbing</p>
+    </div>
+  </div>
+</div>
+
+{% stylesheet %}
+  .features {
+    width: 100%;
+    padding: 80px 20px;
+    background: white;
+  }
+
+  .features-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+  }
+
+  .feature-card {
+    text-align: center;
+    padding: 30px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+  }
+
+  .feature-card:hover {
+    background: #FAF7F2;
+  }
+
+  .feature-icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .feature-title {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+    color: #0D0D0D;
+  }
+
+  .feature-desc {
+    font-size: 13px;
+    color: #666;
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  @media (max-width: 990px) {
+    .features-container {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+    }
+  }
+
+  @media (max-width: 750px) {
+    .features {
+      padding: 60px 20px;
+    }
+
+    .features-container {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .feature-card {
+      padding: 20px;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Features",
+  "settings": [
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent color",
+      "default": "#C9A96E"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Features"
+    }
+  ]
+}
+{% endschema %}

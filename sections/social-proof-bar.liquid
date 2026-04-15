@@ -1,0 +1,98 @@
+<div class="social-proof-bar" style="--accent-gold: {{ section.settings.accent_color }};">
+  <div class="proof-container">
+    <div class="proof-item">
+      <span class="proof-icon">⭐⭐⭐⭐⭐</span>
+      <span class="proof-text">4.9/5 from 2,400+ customers</span>
+    </div>
+    <div class="proof-divider"></div>
+    <div class="proof-item">
+      <span class="proof-icon">🚚</span>
+      <span class="proof-text">Free shipping on all orders</span>
+    </div>
+    <div class="proof-divider"></div>
+    <div class="proof-item">
+      <span class="proof-icon">🔄</span>
+      <span class="proof-text">30-day money back guarantee</span>
+    </div>
+    <div class="proof-divider"></div>
+    <div class="proof-item">
+      <span class="proof-icon">🌿</span>
+      <span class="proof-text">Vegan & cruelty-free</span>
+    </div>
+  </div>
+</div>
+
+{% stylesheet %}
+  .social-proof-bar {
+    width: 100%;
+    background: var(--accent-gold);
+    padding: 20px;
+  }
+
+  .proof-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .proof-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .proof-icon {
+    font-size: 20px;
+  }
+
+  .proof-text {
+    font-size: 13px;
+    font-weight: 600;
+    color: #0D0D0D;
+  }
+
+  .proof-divider {
+    display: none;
+  }
+
+  @media (max-width: 990px) {
+    .proof-container {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 750px) {
+    .proof-container {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .proof-text {
+      font-size: 12px;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Social proof bar",
+  "settings": [
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Background color",
+      "default": "#C9A96E"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Social proof bar"
+    }
+  ]
+}
+{% endschema %}

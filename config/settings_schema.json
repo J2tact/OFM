@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Colors",
+    "settings": [
+      {
+        "type": "color",
+        "id": "accent_gold",
+        "label": "Accent color",
+        "default": "#C9A96E"
+      }
+    ]
+  }
+]

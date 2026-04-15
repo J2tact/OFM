@@ -1,0 +1,125 @@
+<div class="problem-solution" style="--accent-gold: {{ section.settings.accent_color }};">
+  <div class="ps-container">
+    <div class="ps-column ps-problem">
+      <h3 class="ps-headline">Your foundation isn't the problem.</h3>
+      <p class="ps-copy">You've switched foundations, tried different techniques, even invested in expensive primers. But it still looks cakey by noon. The problem was never your foundation — it was your brush.</p>
+    </div>
+    <div class="ps-column ps-solution">
+      <h3 class="ps-headline">Meet The Buffer Brush.</h3>
+      <p class="ps-copy">Designed with a fluffy dome shape that buffs foundation seamlessly into skin. Professional results at home. No cakey buildup. Ever.</p>
+      <a href="{{ section.settings.cta_link }}" class="ps-cta">Get Yours Now</a>
+    </div>
+  </div>
+</div>
+
+{% stylesheet %}
+  .problem-solution {
+    width: 100%;
+    padding: 100px 20px;
+    background: #FAF7F2;
+  }
+
+  .ps-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  .ps-column {
+    padding: 40px;
+  }
+
+  .ps-problem {
+    background: white;
+    border-left: 4px solid #0D0D0D;
+  }
+
+  .ps-solution {
+    background: #0D0D0D;
+    color: white;
+    border-left: 4px solid var(--accent-gold);
+  }
+
+  .ps-headline {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 16px 0;
+    line-height: 1.3;
+  }
+
+  .ps-copy {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0 0 24px 0;
+    opacity: 0.95;
+  }
+
+  .ps-solution .ps-copy {
+    color: #C0C0C0;
+  }
+
+  .ps-cta {
+    display: inline-block;
+    background: var(--accent-gold);
+    color: #0D0D0D;
+    padding: 12px 32px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+
+  .ps-cta:hover {
+    background: #DFB89F;
+    transform: translateY(-2px);
+  }
+
+  @media (max-width: 768px) {
+    .ps-container {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .ps-column {
+      padding: 30px;
+    }
+
+    .ps-headline {
+      font-size: 24px;
+    }
+
+    .ps-copy {
+      font-size: 14px;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Problem/solution",
+  "settings": [
+    {
+      "type": "url",
+      "id": "cta_link",
+      "label": "CTA link"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent color",
+      "default": "#C9A96E"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Problem/solution"
+    }
+  ]
+}
+{% endschema %}

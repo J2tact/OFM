@@ -1,0 +1,95 @@
+<div class="trust-footer" style="--accent-gold: {{ section.settings.accent_color }};">
+  <div class="trust-footer-container">
+    <div class="trust-item">
+      <span class="trust-icon">🔒</span>
+      <span class="trust-label">Secure checkout</span>
+    </div>
+    <div class="trust-item">
+      <span class="trust-icon">🚚</span>
+      <span class="trust-label">Free US shipping</span>
+    </div>
+    <div class="trust-item">
+      <span class="trust-icon">🔄</span>
+      <span class="trust-label">30-day returns</span>
+    </div>
+    <div class="trust-item">
+      <span class="trust-icon">🌿</span>
+      <span class="trust-label">Cruelty-free</span>
+    </div>
+    <div class="trust-item">
+      <span class="trust-icon">⭐</span>
+      <span class="trust-label">4.9/5 rated</span>
+    </div>
+  </div>
+</div>
+
+{% stylesheet %}
+  .trust-footer {
+    width: 100%;
+    background: #FAF7F2;
+    padding: 40px 20px;
+    border-top: 1px solid #e0e0e0;
+  }
+
+  .trust-footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    text-align: center;
+  }
+
+  .trust-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .trust-icon {
+    font-size: 24px;
+  }
+
+  .trust-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #0D0D0D;
+  }
+
+  @media (max-width: 990px) {
+    .trust-footer-container {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  @media (max-width: 750px) {
+    .trust-footer-container {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .trust-label {
+      font-size: 11px;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Trust footer",
+  "settings": [
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent color",
+      "default": "#C9A96E"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Trust footer"
+    }
+  ]
+}
+{% endschema %}

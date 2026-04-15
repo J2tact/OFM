@@ -1,0 +1,169 @@
+<div class="bundle-cta" style="--accent-gold: {{ section.settings.accent_color }};">
+  <div class="bundle-container">
+    <h2 class="bundle-headline">Get the best results — grab 2 and save.</h2>
+    
+    <div class="bundle-cards">
+      <div class="bundle-card">
+        <div class="bundle-quantity">1 Brush</div>
+        <div class="bundle-price">$40</div>
+        <a href="{{ section.settings.single_link }}" class="bundle-button">Add to Cart</a>
+      </div>
+      <div class="bundle-card bundle-card--popular">
+        <div class="bundle-badge">Most Popular 🏆</div>
+        <div class="bundle-quantity">2 Brushes</div>
+        <div class="bundle-savings">Save $10</div>
+        <div class="bundle-price">$70</div>
+        <a href="{{ section.settings.bundle_link }}" class="bundle-button">Add to Cart</a>
+      </div>
+      <div class="bundle-card">
+        <div class="bundle-quantity">3 Brushes</div>
+        <div class="bundle-savings">Save $21</div>
+        <div class="bundle-price">$99</div>
+        <a href="{{ section.settings.triple_link }}" class="bundle-button">Add to Cart</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% stylesheet %}
+  .bundle-cta {
+    width: 100%;
+    padding: 100px 20px;
+    background: #0D0D0D;
+    color: white;
+  }
+
+  .bundle-container {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .bundle-headline {
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    margin: 0 0 60px 0;
+  }
+
+  .bundle-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+
+  .bundle-card {
+    background: #1a1a1a;
+    border: 2px solid #333;
+    padding: 40px 30px;
+    text-align: center;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+  }
+
+  .bundle-card:hover {
+    border-color: var(--accent-gold);
+  }
+
+  .bundle-card--popular {
+    border-color: var(--accent-gold);
+    background: linear-gradient(135deg, rgba(201, 169, 110, 0.08) 0%, transparent 100%);
+    transform: scale(1.05);
+  }
+
+  .bundle-badge {
+    display: inline-block;
+    background: var(--accent-gold);
+    color: #0D0D0D;
+    padding: 6px 12px;
+    border-radius: 2px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+  }
+
+  .bundle-quantity {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+  }
+
+  .bundle-savings {
+    font-size: 12px;
+    color: var(--accent-gold);
+    margin: 8px 0;
+    font-weight: 700;
+  }
+
+  .bundle-price {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--accent-gold);
+    margin: 16px 0 24px 0;
+  }
+
+  .bundle-button {
+    display: block;
+    background: var(--accent-gold);
+    color: #0D0D0D;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+
+  .bundle-button:hover {
+    background: #DFB89F;
+  }
+
+  @media (max-width: 768px) {
+    .bundle-cards {
+      grid-template-columns: 1fr;
+    }
+
+    .bundle-card--popular {
+      transform: none;
+    }
+
+    .bundle-headline {
+      font-size: 28px;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Bundle CTA",
+  "settings": [
+    {
+      "type": "url",
+      "id": "single_link",
+      "label": "1-brush link"
+    },
+    {
+      "type": "url",
+      "id": "bundle_link",
+      "label": "2-brush link"
+    },
+    {
+      "type": "url",
+      "id": "triple_link",
+      "label": "3-brush link"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent color",
+      "default": "#C9A96E"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Bundle CTA"
+    }
+  ]
+}
+{% endschema %}

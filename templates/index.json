@@ -1,0 +1,34 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero-banner"
+    },
+    "social_proof": {
+      "type": "social-proof-bar"
+    },
+    "problem_solution": {
+      "type": "problem-solution"
+    },
+    "features": {
+      "type": "features"
+    },
+    "testimonials": {
+      "type": "testimonials"
+    },
+    "bundle_cta": {
+      "type": "bundle-cta"
+    },
+    "trust_footer": {
+      "type": "trust-footer"
+    }
+  },
+  "order": [
+    "hero",
+    "social_proof",
+    "problem_solution",
+    "features",
+    "testimonials",
+    "bundle_cta",
+    "trust_footer"
+  ]
+}
