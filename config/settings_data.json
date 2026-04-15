@@ -1,5 +1,26 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
-  "current": "Default",
+  "current": {
+    "accent_gold": "#C9A96E",
+    "content_for_index": [],
+    "blocks": {
+      "12795277853785214543": {
+        "type": "shopify://apps/dropmagic/blocks/dropmagic/464ff17b-8066-4488-ae39-ef396627ec8f",
+        "disabled": false,
+        "settings": {
+          "enabled": true
+        }
+      }
+    }
+  },
   "presets": {
     "Default": {
       "accent_gold": "#C9A96E"
